@@ -29,8 +29,6 @@ kids.forEach(([file,name,day,desc,color],i)=>{
  const img=new Image();img.src=file+'.webp';img.alt='';const title=document.createElement('strong');title.textContent=name;
  const subtitle=document.createElement('small');subtitle.textContent=day;b.append(img,title,subtitle);b.onclick=()=>openAlbum(portraits,i,'Семейный альбом');get('portraits').append(b);
 });
-get('boat').onclick=()=>openAlbum([['boat','Кораблик у кувшинок','Течение вынесло кораблик к цветам. Где бы ты поставил для него маленькую пристань?']],0,'На берегу Казанки');
-const boatCard=document.createElement('a');boatCard.href='#parents';boatCard.className='kid';boatCard.innerHTML='<img src="boat.webp" alt=""><strong>Кораблик</strong><small>К маме и папе</small>';get('portraits').append(boatCard);
 function readBook(){
  const spreads=sheets.slice(1);
  const entries=window.matchMedia('(max-width:600px)').matches
